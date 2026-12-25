@@ -6,13 +6,15 @@ La réponse à la [question de Martin Winter](https://mathoverflow.net/questions
 
 ## Référence
 
-Kanaan, Daniel. *Convex polytopes from edge lengths and normal cone masses*. Manuscrit du 25 décembre 2026.
+Kanaan, Daniel. *Convex polytopes from edge lengths and normal cone masses*. Manuscrit du 25 décembre 2026. [Hexagon 2612.08003v1](https://hexagonmath.org/abs/2612.08003v1).
+
+Hexagon a attribué cet identifiant au dépôt. La fiche devient publique après accord de la modération.
 
 Merci de citer cet article pour les résultats mathématiques. Pour les vérifications, indiquer en plus la version 1.0.0 du supplément Lean, son [empreinte](SHA256SUMS.txt) et les éventuelles modifications.
 
 ## Vérification
 
-Télécharger **Kanaan-Winter-Lean-v1.zip** dans les [versions publiées](https://github.com/cedredany-cyber/winter-polytopes/releases). Les archives automatiques de cet index ne contiennent pas les preuves. Vérifier l’empreinte de la page 9 et suivre les [instructions](REPRODUCIBILITY.md) sous Lean et Mathlib 4.36.0. Le contrôle consigné porte sur 257 modules, 3 694 déclarations et 66 cibles nommées, dont le corollaire 6.
+Télécharger [**Kanaan-Winter-Lean-v1.zip**](https://github.com/cedredany-cyber/winter-polytopes/releases/download/v1.0.0/Kanaan-Winter-Lean-v1.zip) dans la [version v1.0.0](https://github.com/cedredany-cyber/winter-polytopes/releases/tag/v1.0.0). Les archives automatiques de cet index ne contiennent pas les preuves. Vérifier l’empreinte de la page 9 et suivre les [instructions](REPRODUCIBILITY.md) sous Lean et Mathlib 4.36.0. Le contrôle consigné porte sur 257 modules, 3 694 déclarations et 66 cibles nommées, dont le corollaire 6.
 
 ## Contributions et licences
 

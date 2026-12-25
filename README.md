@@ -6,13 +6,15 @@ This work answers [Martin Winter’s question on MathOverflow](https://mathoverf
 
 ## Paper and citation
 
-Kanaan, Daniel. *Convex polytopes from edge lengths and normal cone masses*. Manuscript dated 25 December 2026.
+Kanaan, Daniel. *Convex polytopes from edge lengths and normal cone masses*. Manuscript dated 25 December 2026. [Hexagon 2612.08003v1](https://hexagonmath.org/abs/2612.08003v1).
+
+Hexagon assigned this identifier at submission. The record becomes public after moderator approval.
 
 Please cite the paper when using the reconstruction theorem or the analytic estimates. For verification results, also specify the Lean supplement, version 1.0.0, its [SHA-256 digest](SHA256SUMS.txt) and any changes. See [CITATION.cff](CITATION.cff).
 
 ## Lean proof archive
 
-Download **Kanaan-Winter-Lean-v1.zip** from [Releases](https://github.com/cedredany-cyber/winter-polytopes/releases). The automatically generated source archives of this index do not contain the proofs. Compare the downloaded file with the digest on page 9 of the paper. Follow the [verification instructions](REPRODUCIBILITY.md) with Lean and Mathlib 4.36.0.
+Download [**Kanaan-Winter-Lean-v1.zip**](https://github.com/cedredany-cyber/winter-polytopes/releases/download/v1.0.0/Kanaan-Winter-Lean-v1.zip) from [release v1.0.0](https://github.com/cedredany-cyber/winter-polytopes/releases/tag/v1.0.0). The automatically generated source archives of this index do not contain the proofs. Compare the downloaded file with the digest on page 9 of the paper. Follow the [verification instructions](REPRODUCIBILITY.md) with Lean and Mathlib 4.36.0.
 
 The recorded kernel replay covers 257 modules, 3,694 declarations and 66 named targets. Selected declarations are listed below.
 
