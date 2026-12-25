@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite Daniel Kanaan's paper for the result. For computational checks, also identify the Lean supplement, version 1.0.0, and any changes."
+type: software
+title: "Convex polytopes from edge lengths and normal cone masses — Lean supplement"
+authors:
+  - family-names: Kanaan
+    given-names: Daniel
+    orcid: "https://orcid.org/0009-0006-5641-1345"
+version: "1.0.0"
+abstract: "Lean 4.36.0 formalization of the solution to MathOverflow 466455. Daniel Kanaan directed the work. OpenAI's ChatGPT developed the arguments, drafted most of the paper and generated the formalization and verification scripts."
+repository-code: "https://github.com/cedredany-cyber/winter-polytopes"
+preferred-citation:
+  type: generic
+  title: "Convex polytopes from edge lengths and normal cone masses"
+  authors:
+    - family-names: Kanaan
+      given-names: Daniel
+      orcid: "https://orcid.org/0009-0006-5641-1345"
+  year: 2026
+  notes: "Manuscript dated 25 December 2026. Project directed by Daniel Kanaan with substantial assistance from OpenAI's ChatGPT. See the contribution statement on page 9."
