@@ -6,9 +6,7 @@ La réponse à la [question de Martin Winter](https://mathoverflow.net/questions
 
 ## Référence
 
-Kanaan, Daniel. *Convex polytopes from edge lengths and normal cone masses*. Manuscrit du 25 décembre 2026. [Hexagon 2612.08003v1](https://hexagonmath.org/abs/2612.08003v1).
-
-Hexagon a attribué cet identifiant au dépôt. La fiche devient publique après accord de la modération.
+Kanaan, Daniel. *Convex polytopes from edge lengths and normal cone masses*. Manuscrit du 25 décembre 2026. [Hexagon 2612.08003v1](https://hexagonmath.org/2612.08003v1).
 
 Merci de citer cet article pour les résultats mathématiques. Pour les vérifications, indiquer en plus la version 1.0.0 du supplément Lean, son [empreinte](SHA256SUMS.txt) et les éventuelles modifications.
 
@@ -21,3 +19,9 @@ Télécharger [**Kanaan-Winter-Lean-v1.zip**](https://github.com/cedredany-cyber
 Daniel Kanaan a choisi la question et dirigé les recherches. ChatGPT d’OpenAI a développé les arguments, rédigé l’essentiel du texte, produit la formalisation et les scripts, puis exécuté les contrôles internes. Ces vérifications ne constituent pas une expertise scientifique indépendante.
 
 La permission du fichier `LICENSE-KANAAN.txt` de l’archive couvre l’étude et la vérification privées des contributions propres dans la mesure des droits détenus. Elle exclut la redistribution et l’entraînement de modèles. Les éléments adaptés d’Open Math Agents conservent leurs droits Apache 2.0. Consulter les mentions d’origine et les licences dans l’archive.
+
+## Autres travaux de Daniel Kanaan
+
+[Réalisations réelles de trois graphes minimalement rigides](https://hexagonmath.org/2612.05997v2) · [Guide sur GitHub](https://github.com/cedredany-cyber/spatial-rigidity-v4) · [Archive Zenodo des preuves pour les graphes](https://doi.org/10.5281/zenodo.25529634)
+
+[Toutes les prépublications sur Hexagon](https://hexagonmath.org/users/user_a40399c6-9101-4e17-8327-a3421d6d1769)
