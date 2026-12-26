@@ -6,9 +6,7 @@ This work answers [Martin Winter’s question on MathOverflow](https://mathoverf
 
 ## Paper and citation
 
-Kanaan, Daniel. *Convex polytopes from edge lengths and normal cone masses*. Manuscript dated 25 December 2026. [Hexagon 2612.08003v1](https://hexagonmath.org/abs/2612.08003v1).
-
-Hexagon assigned this identifier at submission. The record becomes public after moderator approval.
+Kanaan, Daniel. *Convex polytopes from edge lengths and normal cone masses*. Manuscript dated 25 December 2026. [Hexagon 2612.08003v1](https://hexagonmath.org/2612.08003v1).
 
 Please cite the paper when using the reconstruction theorem or the analytic estimates. For verification results, also specify the Lean supplement, version 1.0.0, its [SHA-256 digest](SHA256SUMS.txt) and any changes. See [CITATION.cff](CITATION.cff).
 
@@ -31,3 +29,9 @@ The recorded kernel replay covers 257 modules, 3,694 declarations and 66 named t
 Daniel Kanaan selected the question and directed the project. OpenAI’s ChatGPT developed the mathematical arguments, drafted most of the paper, generated the formalization and verification scripts, and ran the checks. The recorded checks were part of the same AI-assisted research process. No independent peer review is claimed.
 
 The original contributions in the proof archive are covered by its `LICENSE-KANAAN.txt` to the extent rights subsist. That permission covers private study and verification and excludes redistribution and model training. The adapted material from [Open Math Agents](https://github.com/lefttosolve2/open-math-agents/blob/main/statements/mo-466455.lean) retains its Apache 2.0 terms. See `THIRD-PARTY.md`, `NOTICE` and `Formal/LICENSE-OMA.txt` in the archive.
+
+## More work by Daniel Kanaan
+
+[Regular real embeddings of three minimally rigid graphs in three dimensions](https://hexagonmath.org/2612.05997v2) · [Guide on GitHub](https://github.com/cedredany-cyber/spatial-rigidity-v4) · [Graph proofs on Zenodo](https://doi.org/10.5281/zenodo.25529634)
+
+[All preprints on Hexagon](https://hexagonmath.org/users/user_a40399c6-9101-4e17-8327-a3421d6d1769)
