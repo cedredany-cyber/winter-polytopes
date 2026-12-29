@@ -111,7 +111,7 @@
       "configFile": "lakefile.toml"
     }
   ],
-  "name": "winter-reconstruction",
+  "name": "winterReconstruction",
   "lakeDir": ".lake",
   "fixedToolchain": true
 }

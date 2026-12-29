@@ -1,4 +1,4 @@
-name = "winter-reconstruction"
+name = "winterReconstruction"
 version = "1.0.0"
 defaultTargets = ["Challenge", "Solution"]
 
