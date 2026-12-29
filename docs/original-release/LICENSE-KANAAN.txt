@@ -1,0 +1,19 @@
+Kanaan verification licence, version 1.0, 25 December 2026
+
+To the extent that rights subsist and are held by Daniel Kanaan, the
+following terms cover only the original contributions to this supplement.
+The licensor grants a non-exclusive, royalty-free permission to download,
+read, run, check and adapt these contributions privately for study,
+review and reproducibility. You may make the copies needed for these uses.
+Retain the notices and credit Daniel Kanaan, the title and the version when
+reporting checks. State any changes you have made.
+
+This permission does not include redistribution, publication of copies,
+sublicensing, or use to train or fine-tune models. A repository to which
+the licensor directly submits the archive may preserve it and provide
+unaltered copies in accordance with the access settings he selects.
+No warranty is given. All other applicable rights are reserved.
+
+These terms do not limit applicable statutory permissions, mathematical
+facts, ideas or independent proofs. They do not restrict any rights
+granted by the upstream licence. See THIRD-PARTY.md and NOTICE.
