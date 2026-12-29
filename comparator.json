@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "WinterReconstruction.defect_probability",
+    "WinterReconstruction.labelled",
+    "WinterReconstruction.all_dimensions_affine"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

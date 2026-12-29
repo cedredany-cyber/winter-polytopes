@@ -1,0 +1,91 @@
+version: v0.4
+project:
+  name: Labelled reconstruction of polytopes from edge lengths and normal cone masses
+  authors:
+  - Daniel Kanaan
+  responsible_maintainers:
+  - Daniel Kanaan
+  license: CC-BY-NC-SA-4.0
+  description: Two full-dimensional convex polytopes in Euclidean three-space have the same labelled
+    edge graph, corresponding edge lengths and vertex angular defects. We prove that the prescribed
+    vertex correspondence extends to a Euclidean isometry, possibly reversing orientation. The
+    angular defect at each vertex equals four pi times the standard Gaussian mass of its normal
+    cone. In arbitrary finite-dimensional real inner product spaces, corresponding edge lengths,
+    labelled edges and Gaussian normal-cone masses determine all labelled distances and the unique
+    affine isometry between the affine spans extending the specified correspondence. These statements
+    assume two given realisations.
+classification:
+  arxiv:
+  - math.MG
+  msc2020:
+  - 52B10
+  - 52B11
+sources:
+- type: paper
+  title: Convex polytopes from edge lengths and normal cone masses
+  authors:
+  - Daniel Kanaan
+  id: https://hexagonmath.org/2612.08003v1
+  relationship: formalizes
+  note: Theorems 1 and 2, the defect identity and the uniqueness in the proof of Theorem 2. Analytic
+    estimates elsewhere in the paper are outside the selected statements.
+  author_endorsement: participated
+  location: Theorems 1 and 2, the defect identity and uniqueness in the proof of Theorem 2
+- type: web discussion
+  title: Is a convex polyhedron determined by its edge lengths and angular defects?
+  authors:
+  - Martin Winter
+  id: https://mathoverflow.net/questions/466455
+  relationship: background
+  note: The vertex correspondence is fixed as specified in the clarification.
+- type: paper
+  title: Rigidity, tensegrity and reconstruction of polytopes under metric constraints
+  authors:
+  - Martin Winter
+  id: https://doi.org/10.1093/imrn/rnad298
+  relationship: background
+  note: Theorem 4.7 and Corollary 4.14 use additional metric restrictions.
+related_formalizations:
+- id: https://github.com/cedredany-cyber/winter-polytopes/releases/tag/v1.0.0
+  relationship: builds-on
+  note: Daniel Kanaan, Lean supplement 1.0.0. The archive is a release asset. The substantive
+    proof closure is included as source, with imports and visibility adapted to Lean modules.
+    The comparison targets are new wrappers.
+- id: https://github.com/lefttosolve2/open-math-agents/blob/main/statements/mo-466455.lean
+  relationship: adapts
+  note: Open Math Agents, Git blob f05d99abaa60b8ff6b47c9acac3cb317d3905dbb. Apache-2.0 definitions
+    and hull-congruence statement. The label-preserving conclusion is stronger. See THIRD-PARTY.md
+    and NOTICE.
+automation:
+  methods:
+  - method: agent
+    tool_setup: OpenAI ChatGPT
+    notes: Daniel Kanaan selected the question and directed the project. ChatGPT developed the
+      mathematical arguments, drafted most of the paper, wrote the formalisation and verification
+      scripts, and ran the checks.
+  - method: agent
+    tool_setup: OpenAI Codex
+    notes: Prepared the Lean module port, the standalone challenge, proof wrappers, configuration
+      and scope audit for the selected geometrical claims.
+review:
+  status: agent-reviewed
+  notes: AI-assisted internal review of the selected claims and their dependencies. No independent
+    human peer review or Palomar approval is claimed.
+alignment:
+  notes: Only the given labelled data are compared. No existence test, recovery algorithm, orientation
+    constraint or uniqueness under arbitrary relabellings is asserted. For proper affine spans
+    the ambient extension need not be unique. See README.md for Gaussian conventions, the proof
+    route and omitted results.
+  statements:
+  - source: Defect and Gaussian normal mass in dimension three
+    lean: WinterReconstruction.defect_probability
+    module: Solution
+    status: proved_locally
+  - source: Theorem 1 for a prescribed labelling in dimension three
+    lean: WinterReconstruction.labelled
+    module: Solution
+    status: proved_locally
+  - source: Theorem 2 with uniqueness on affine spans
+    lean: WinterReconstruction.all_dimensions_affine
+    module: Solution
+    status: proved_locally

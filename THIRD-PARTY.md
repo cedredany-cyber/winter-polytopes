@@ -1,0 +1,5 @@
+# Upstream statement
+
+The original Lean definitions and theorem statement in statements/mo-466455.lean are from [Open Math Agents](https://github.com/lefttosolve2/open-math-agents/blob/main/statements/mo-466455.lean), Git blob f05d99abaa60b8ff6b47c9acac3cb317d3905dbb, SHA-256 715001e8580199d9b0165f7e2d63c6e7b96e54255def94380fa1e6549dd7631c. They concern Martin Winter's [question](https://mathoverflow.net/questions/466455).
+
+The upstream portions in Formal/Lean/WinterAngularData.lean, Formal/Lean/WinterAngularFinal.lean and Formal/Lean/WinterConformity.lean retain their Apache License 2.0 terms. See Formal/LICENSE-OMA.txt and the upstream NOTICE reproduced here. The latter describes the originating repository, not the contents of this supplement. See each header for modifications including split files, imports, proofs or namespace changes. The upstream terms remain in effect for all upstream material. No endorsement is implied. Lean and Mathlib are external dependencies, not distributed here.
