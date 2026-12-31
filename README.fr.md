@@ -22,6 +22,6 @@ La permission du fichier `LICENSE-KANAAN.txt` de l’archive couvre l’étude e
 
 ## Autres travaux de Daniel Kanaan
 
-[Réalisations réelles de trois graphes minimalement rigides](https://hexagonmath.org/2612.05997v2) · [Guide sur GitHub](https://github.com/cedredany-cyber/spatial-rigidity-v4) · [Archive Zenodo des preuves pour les graphes](https://doi.org/10.5281/zenodo.25529634)
+[Réalisations réelles de cinq graphes minimalement rigides](https://hexagonmath.org/2612.05997v3) · [Guide sur GitHub](https://github.com/cedredany-cyber/spatial-rigidity-v4) · [Archive Zenodo des preuves pour les graphes](https://doi.org/10.5281/zenodo.25529634)
 
 [Toutes les prépublications sur Hexagon](https://hexagonmath.org/users/user_a40399c6-9101-4e17-8327-a3421d6d1769)

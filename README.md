@@ -1,5 +1,9 @@
 # Convex polytopes from edge lengths and normal cone masses
 
+[Hexagon 2612.08003v1](https://hexagonmath.org/2612.08003v1) · [PDF](2612.08003v1.pdf) · [Source ZIP](2612.08003v1.zip) · [BibTeX](2612.08003v1.bib) · [SHA-256](SHA256-HEXAGON.txt)
+
+The PDF and source archive reproduce the public Hexagon files. The [record](https://hexagonmath.org/2612.08003v1) documents AI use, human review and distribution terms (HEX 1.0). No additional licence is granted for these files. Run `sha256sum -c SHA256-HEXAGON.txt` from this directory to verify both files.
+
 **Daniel Kanaan** · [ORCID 0009-0006-5641-1345](https://orcid.org/0009-0006-5641-1345) · [Français](README.fr.md)
 
 This work answers [Martin Winter’s question on MathOverflow](https://mathoverflow.net/questions/466455). A graph isomorphism between convex three-dimensional polytopes that preserves corresponding edge lengths and angular defects extends to a Euclidean isometry. The general theorem uses normal cone probabilities in any finite dimension. The result establishes uniqueness for realizable data.
@@ -32,6 +36,6 @@ The original contributions in the proof archive are covered by its `LICENSE-KANA
 
 ## More work by Daniel Kanaan
 
-[Regular real embeddings of three minimally rigid graphs in three dimensions](https://hexagonmath.org/2612.05997v2) · [Guide on GitHub](https://github.com/cedredany-cyber/spatial-rigidity-v4) · [Graph proofs on Zenodo](https://doi.org/10.5281/zenodo.25529634)
+[Regular real embeddings of five minimally rigid graphs in three dimensions](https://hexagonmath.org/2612.05997v3) · [Guide on GitHub](https://github.com/cedredany-cyber/spatial-rigidity-v4) · [Graph proofs on Zenodo](https://doi.org/10.5281/zenodo.25529634)
 
 [All preprints on Hexagon](https://hexagonmath.org/users/user_a40399c6-9101-4e17-8327-a3421d6d1769)
